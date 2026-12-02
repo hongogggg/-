@@ -28,6 +28,10 @@
 | [payment-collection-ledger](skills/payment-collection-ledger/SKILL.md) | 收博主账号、记打款台账，月底批量打款不漏不重 | ✅ 可用 |
 | [blogger-complaint-handling](skills/blogger-complaint-handling/SKILL.md) | 博主闹情绪/要投诉时怎么接话——先接情绪再谈方案，别越谈越僵 | ✅ 可用 |
 | [skill-install-security-review](skills/skill-install-security-review/SKILL.md) | 装别人做的 skill 之前，先验货——看它会不会偷你的账号信息、乱删东西 | ✅ 可用 |
+| [public-content-publish](skills/public-content-publish/SKILL.md) | 东西发到公网前先把名字、公司、金额擦干净，发完再复查一遍 | ✅ 可用 |
+| [cpolar-tunnel-sync](skills/cpolar-tunnel-sync/SKILL.md) | 每天拿当天最新的公网访问链接，先自己打开试试再发给大家 | ✅ 可用 |
+| [settlement-system-iteration](skills/settlement-system-iteration/SKILL.md) | 分账系统一版一版改，每版只动一处，你确认了才往下走 | ✅ 可用 |
+| [automation-task-setup](skills/automation-task-setup/SKILL.md) | 建定时任务（每天签到、每周提醒）——写清楚任务内容，调度单独设 | ✅ 可用 |
 
 ## 沉淀规矩
 
