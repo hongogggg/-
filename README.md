@@ -19,14 +19,14 @@
 
 ## Skill 索引
 
-| Skill | 用途 | 状态 |
+| Skill | 大白话用途 | 状态 |
 |---|---|---|
-| [skill-install-security-review](skills/skill-install-security-review/SKILL.md) | 安装第三方 skill 前的安全审查 | ✅ 可用 |
+| [skill-install-security-review](skills/skill-install-security-review/SKILL.md) | 装别人做的 skill 之前，先验货——看它会不会偷你的账号信息、乱删东西 | ✅ 可用 |
 
 ## 沉淀规矩
 
 1. **触发**：每完成一个可复用流程（分账结算、博主招募审核、合同审核、催稿、发布部署、数据核对…）即沉淀
-2. **格式**：按 `_template/SKILL.md`，含触发词 / 步骤 / 判据 / 常见坑
+2. **格式**：按 `_template/SKILL.md`，开头必须有**大白话说明**（这是干嘛的 / 啥时候用 / 怎么用 / 注意啥），再接触发词 / 步骤 / 判据 / 常见坑。**用说人话的方式写，不整官方腔**
 3. **脱敏**：推公开仓库前按 `CONTRIBUTING.md` 逐条过 checklist
 4. **双存**：`~/.workbuddy/skills/` 留本地版，本仓库留（脱敏）版
 
