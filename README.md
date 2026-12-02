@@ -21,6 +21,12 @@
 
 | Skill | 大白话用途 | 状态 |
 |---|---|---|
+| [blogger-recruit-review](skills/blogger-recruit-review/SKILL.md) | 筛博主时用统一尺子打分，不靠感觉拍脑袋，谁该签一目了然 | ✅ 可用 |
+| [profit-share-settlement](skills/profit-share-settlement/SKILL.md) | 算分账——一笔合作款怎么拆成博主和机构各拿多少，顺序错了数就错 | ✅ 可用 |
+| [contract-review](skills/contract-review/SKILL.md) | 签合同前逐条挑坑——付款、违约、样品、退款、审计，标出必须改的 | ✅ 可用 |
+| [content-deadline-tracking](skills/content-deadline-tracking/SKILL.md) | 盯着一堆博主的稿子进度和交期，到点按节奏催，不漏不惹毛人 | ✅ 可用 |
+| [payment-collection-ledger](skills/payment-collection-ledger/SKILL.md) | 收博主账号、记打款台账，月底批量打款不漏不重 | ✅ 可用 |
+| [blogger-complaint-handling](skills/blogger-complaint-handling/SKILL.md) | 博主闹情绪/要投诉时怎么接话——先接情绪再谈方案，别越谈越僵 | ✅ 可用 |
 | [skill-install-security-review](skills/skill-install-security-review/SKILL.md) | 装别人做的 skill 之前，先验货——看它会不会偷你的账号信息、乱删东西 | ✅ 可用 |
 
 ## 沉淀规矩
